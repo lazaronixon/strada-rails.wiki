@@ -1,6 +1,6 @@
 ```html+erb
 <details data-controller="bridge--menu">
-  <summary data-controller="bridge--nav-button">Options</summary>
+  <summary data-controller="bridge--nav-button" data-action="click->bridge--menu#show">Options</summary>
   <div>
     <div data-bridge--menu-target="title">Contact Options</div>
     <div><%= link_to "Edit this contact", edit_contact_path(@contact), data: { bridge__menu_target: "item" } %></div>
