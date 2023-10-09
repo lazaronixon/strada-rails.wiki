@@ -9,6 +9,8 @@
 </details>
 ```
 
+app/javascript/controllers/bridge/menu_controller.js
+
 ```javascript
 import { BridgeComponent } from "@hotwired/strada"
 import { BridgeElement } from "@hotwired/strada"
